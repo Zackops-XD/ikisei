@@ -107,7 +107,7 @@ if ($view === 'users') {
             <?php elseif ($view === 'reset'): ?>
                 <h2 class="login-subheadline">Ubah Kata Sandi!</h2>
             <?php elseif ($view === 'users'): ?>
-                <h2 class="login-subheadline">Data Pengguna (CRUD)</h2>
+                <h2 class="login-subheadline">Data Pengguna</h2>
             <?php else: ?>
                 <h2 class="login-subheadline">Ayo Masuk!</h2>
             <?php endif; ?>
